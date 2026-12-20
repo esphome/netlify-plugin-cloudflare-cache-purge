@@ -19,7 +19,7 @@ categories:
     labels:
       - "dependencies"
 
-change-template: "- $TITLE @$AUTHOR (#$NUMBER)"
+change-template: "- $CHANGE_TITLE @$CHANGE_AUTHOR ($CHANGE_REFERENCE)"
 change-title-escapes: '\<*_&'
 
 version-resolver:
